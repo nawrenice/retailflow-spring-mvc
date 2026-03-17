@@ -1,0 +1,120 @@
+
+ body {
+     font-family: Arial, sans-serif;
+     background-color: #f4f4f4;
+     margin: 20px;
+     padding: 20px;
+ }
+
+h1 {
+    text-align: center;
+    color: #333;
+}
+
+.container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border: 1px solid #ddd;
+}
+
+th {
+    background-color: #4CAF50;
+    color: white;
+}
+
+tr:hover {
+    background-color: #f1f1f1;
+}
+
+a {
+    color: #4CAF50;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+form {
+    display: inline;
+}
+
+select {
+    padding: 5px;
+    margin-right: 5px;
+}
+
+input[type="submit"] {
+    padding: 5px 10px;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #45a049;
+}
+
+.message {
+    color: green;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.back-button, .export-button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.back-button {
+    background-color: #007BFF;
+}
+
+.back-button:hover {
+    background-color: #0056b3;
+}
+
+.export-button {
+    background-color: #45a049; /* Green */
+}
+
+.export-button:hover {
+    background-color: #008CBA;
+}
+
+
+ .button {
+     padding: 10px 20px;
+     background-color: #45a049; /* Green */
+     color: white;
+     border: none;
+     border-radius: 5px;
+     text-decoration: none;
+     display: inline-block;
+ }
+
+ .button:hover {
+     background-color: #008CBA;
+ }
